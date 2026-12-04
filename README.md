@@ -14,7 +14,7 @@ clear HTTP errors.
 
 ## Setup
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/sdkharade12/llm-gateway-api.git
 cd llm-gateway-api
 uv sync
 copy .env.example .env      # on macOS/Linux: cp .env.example .env
